@@ -35,3 +35,18 @@ I learned how to read CSV files using Python, group data using Pandas, summarize
 
  • Limitations
 The project uses simulated data and does not represent a live security incident or a production environment.
+
+   • Validation Results
+
+The validation script was tested with three test cases:
+
+- T01 – Normal Input: PASS
+- T02 – Empty DataFrame: PASS
+- T03 – Invalid Severity: PASS
+
+Evidence screenshots are included in this repository.
+
+ • Evidence
+
+- Asset_Inventory_Output.png
+- Python_Validation_Success.png
