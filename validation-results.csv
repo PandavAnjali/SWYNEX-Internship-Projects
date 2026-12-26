@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 records, 6 required fields, 3 assets; inventory generated.","24 records, 6 fields, 3 assets; inventory generated.",PASS,practice-data.csv checked; inventory.csv contains 3 asset rows.
+T02,Missing or empty input,Handle empty input safely; do not create a misleading inventory.,No inventory generated; empty-input warning required.,PASS,Empty DataFrame test case; no asset rows should be produced.
+T03,Constraint violation,"Reject or flag a severity value outside the observed documented set: low, medium, high.",Synthetic test row with severity='urgent' was flagged as invalid.,PASS,Synthetic one-row test derived from practice-data.csv; original file unchanged.
